@@ -13,7 +13,6 @@ export const GET: APIRoute = async () => {
     { loc: `${LIBRARY_URL}/subjects` },
     { loc: `${LIBRARY_URL}/collections` },
     { loc: `${LIBRARY_URL}/about` },
-    { loc: `${LIBRARY_URL}/articles/can-ai-actually-discover-mathematics/`, lastmod: '2026-12-12' },
   ];
   for (const subject of getTaxonomyItems(works, 'subjects')) urls.push({ loc: `${LIBRARY_URL}/subjects/${subject.slug}` });
   for (const collection of getTaxonomyItems(works, 'collections')) urls.push({ loc: `${LIBRARY_URL}/collections/${collection.slug}` });
