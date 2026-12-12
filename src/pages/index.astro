@@ -55,6 +55,16 @@ const catalog = works.map((work) => {
       </form>
     </header>
 
+    <section class="catalog-section" id="articles" aria-labelledby="articles-heading" data-pagefind-ignore="all">
+      <div class="catalog-toolbar">
+        <div><h2 id="articles-heading">Articles</h2></div>
+      </div>
+      <article class="catalog-copy">
+        <h3><a href={`${base}/articles/can-ai-actually-discover-mathematics/`}>Can AI Actually Discover Mathematics?</a></h3>
+        <p>Mathematics &amp; artificial intelligence · December 2026</p>
+      </article>
+    </section>
+
     {catalog.length > 0 && (
       <section class="resume-section" data-continue-section hidden aria-labelledby="resume-heading">
         <div class="compact-heading">
