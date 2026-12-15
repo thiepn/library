@@ -1,10 +1,10 @@
 {
-  "id": "/library/",
+  "id": "/",
   "name": "Thiepn Library",
   "short_name": "Library",
   "description": "A personal digital library and ebook reader with saved progress, highlights, notes, and offline reading.",
-  "start_url": "/library/",
-  "scope": "/library/",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#F5F3EE",
   "theme_color": "#F5F3EE",
@@ -15,19 +15,19 @@
   ],
   "icons": [
     {
-      "src": "/library/library-icon-192-v2.png",
+      "src": "/library-icon-192-v2.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/library/library-icon-512-v2.png",
+      "src": "/library-icon-512-v2.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/library/library-icon-maskable-512-v2.png",
+      "src": "/library-icon-maskable-512-v2.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -37,12 +37,12 @@
     {
       "name": "My Library",
       "short_name": "My Library",
-      "url": "/library/saved"
+      "url": "/saved"
     },
     {
       "name": "Search Library",
       "short_name": "Search",
-      "url": "/library/search"
+      "url": "/search"
     }
   ]
 }

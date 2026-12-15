@@ -18,7 +18,7 @@ async function walk(dir) {
 
 try {
   const assets = (await walk(assetRoot))
-    .map((file) => `/library/${path.relative(libraryRoot, file).split(path.sep).join('/')}`)
+    .map((file) => `/${path.relative(libraryRoot, file).split(path.sep).join('/')}`)
     .sort();
   if (!assets.length) throw new Error('No hashed Astro assets were generated');
   await writeFile(offlineManifest, `${JSON.stringify({ schemaVersion: 1, assets }, null, 2)}\n`, 'utf8');

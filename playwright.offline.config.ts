@@ -25,7 +25,7 @@ export default defineConfig({
   },
   webServer: {
     command: 'node tests/e2e/offline-preview-proxy.mjs',
-    url: `${baseURL}/library`,
+    url: `${baseURL}/`,
     reuseExistingServer: !inCi,
     timeout: 120_000,
   },

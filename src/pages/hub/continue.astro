@@ -4,7 +4,7 @@ import { hubCatalogue } from '../../lib/hub/catalogue';
 const catalogue = await hubCatalogue();
 ---
 <BaseLayout title="Continue reading" noindex>
-  <section class="page section"><h1>Continue reading</h1><p role="status" data-hub-continue>Checking this book’s edition and release…</p><p><a href="/library/saved">Open My Library</a> · <a href="/home/">Back to Home</a></p></section>
+  <section class="page section"><h1>Continue reading</h1><p role="status" data-hub-continue>Checking this book’s edition and release…</p><p><a href="/saved">Open My Library</a> · <a href="https://thiepn.dev/home/">Back to Home</a></p></section>
   <div id="hub-catalogue" data-books={JSON.stringify(catalogue)} hidden></div>
   <script>
     import { continuation, token, type Book } from '../../lib/hub/contract';

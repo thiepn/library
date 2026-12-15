@@ -26,7 +26,9 @@ export interface PublicationRelease {
 }
 
 const releasesRoot = path.join(process.cwd(), 'src/publications/releases');
+// Preserve immutable release registry URLs and derive the public route at runtime.
 const mediaOrigin = 'https://thiepn.dev/library/media/';
+const publicMediaOrigin = 'https://library.thiepn.dev/media/';
 const sha256 = /^[a-f0-9]{64}$/i;
 
 function artifact(value: unknown, kind: 'pdf' | 'epub' | 'cover'): ReleaseArtifact | undefined {
@@ -43,7 +45,7 @@ function artifact(value: unknown, kind: 'pdf' | 'epub' | 'cover'): ReleaseArtifa
   if (!Number.isInteger(candidate.sizeBytes) || Number(candidate.sizeBytes) <= 0) return undefined;
   if (typeof candidate.sha256 !== 'string' || !sha256.test(candidate.sha256)) return undefined;
   return {
-    url: candidate.url,
+    url: `${publicMediaOrigin}${candidate.url.slice(mediaOrigin.length)}`,
     filename: candidate.filename,
     mimeType: candidate.mimeType,
     sizeBytes: Number(candidate.sizeBytes),

@@ -3,8 +3,8 @@ import { defineConfig } from 'astro/config';
 import remarkExplicitHeadingIds from './src/lib/markdown/remark-explicit-heading-ids.mjs';
 
 export default defineConfig({
-  site: 'https://thiepn.dev',
-  base: '/library',
+  site: 'https://library.thiepn.dev',
+  base: '/',
   outDir: './dist/library',
   output: 'static',
   trailingSlash: 'never',

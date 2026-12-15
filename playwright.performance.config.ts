@@ -26,7 +26,7 @@ export default defineConfig({
   },
   webServer: {
     command: 'pnpm exec astro preview --host 127.0.0.1 --port 4321',
-    url: `${baseURL}/library`,
+    url: `${baseURL}/`,
     reuseExistingServer: !inCi,
     timeout: 120_000,
   },

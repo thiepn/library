@@ -1,8 +1,8 @@
 User-agent: *
-Allow: /library/
-Disallow: /library/saved
-Disallow: /library/offline
-Disallow: /library/annotations
-Disallow: /library/ask
+Allow: /
+Disallow: /saved
+Disallow: /offline
+Disallow: /annotations
+Disallow: /ask
 
-Sitemap: https://thiepn.dev/library/sitemap.xml
+Sitemap: https://library.thiepn.dev/sitemap.xml

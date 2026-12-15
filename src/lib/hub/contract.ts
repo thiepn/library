@@ -126,5 +126,5 @@ export function project(books: Book[], epub: unknown[], pdf: unknown[], operatio
 export function continuation(books: Book[], resourceId: string, edition: number, releaseVersion: string): string | null {
   const book = books.find(b => validBook(b) && `${b.workId}:${b.format}` === resourceId && b.edition === edition && b.releaseVersion === releaseVersion);
   if (!book) return null;
-  return book.personalId ? `/library/personal/${book.format === 'epub' ? 'read' : 'pdf'}?id=${encodeURIComponent(book.personalId)}` : book.format === 'epub' ? `/library/read/${book.slug}` : `/library/works/${book.slug}/pdf`;
+  return book.personalId ? `/personal/${book.format === 'epub' ? 'read' : 'pdf'}?id=${encodeURIComponent(book.personalId)}` : book.format === 'epub' ? `/read/${book.slug}` : `/works/${book.slug}/pdf`;
 }
